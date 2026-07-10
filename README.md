@@ -1,6 +1,3 @@
-# Header Image/Banner
-# You can use a beautiful premium design or banner. Below is a modern text-based layout.
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/iacstudio/iacstudio/main/assets/logo.png" width="120" alt="iAC Studio Logo" style="border-radius: 24px; margin-bottom: 20px;" onerror="this.src='https://iac-studio.com/assets/images/brand/logo/logo.png'"/>
   
