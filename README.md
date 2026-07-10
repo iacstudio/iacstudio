@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/iacstudio/iacstudio/main/assets/logo.png" width="120" alt="iAC Studio Logo" style="border-radius: 24px; margin-bottom: 20px;" onerror="this.src='https://iac-studio.com/assets/images/brand/logo/logo.png'"/>
+  <img src="https://raw.githubusercontent.com/iacstudio/iacstudio/main/assets/logo.png" width="120" alt="iAC Studio Logo" style="border-radius: 24px; margin-bottom: 20px;" onerror="this.src='[https://iac-studio.com/assets/images/brand/logo/logo.png](https://iac-studio.com/wp-content/uploads/2026/02/logo_ready_light.svg)'"/>
   
   # 🚀 Welcome to iAC Studio
   **Established in 2019 by Ishtiaq Ali Chughtai**  
